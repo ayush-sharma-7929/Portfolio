@@ -49,12 +49,6 @@ const skillCategories = [
                 icon: <SiHtml5 className="text-4xl text-orange-500" />,
             },
             {
-                name: "CSS",
-                icon: (
-                    <div className="text-4xl font-bold text-blue-500">CSS</div>
-                ),
-            },
-            {
                 name: "JavaScript",
                 icon: <SiJavascript className="text-4xl text-yellow-400" />,
             },
