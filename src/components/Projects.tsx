@@ -4,21 +4,42 @@ import { CheckCircle2, FolderGit2 } from "lucide-react";
 export default function Projects() {
 	const projects = [
 		{
-			title: "Airbnb Clone",
+			title: "LawLens – AI Contract Analyzer",
 			description:
-				"A full-stack Airbnb clone built with the MERN stack, featuring secure authentication and role-based access control.",
+				"A full-stack web application that analyzes legal contracts and returns a plain-English summary, key clauses, and risk flags rated low to critical.",
 			highlights: [
-				"Created an Airbnb clone using the MERN stack (MongoDB, Express.js, React, Node.js)",
-				"Implemented role-based access control (RBAC) to separate user and host permissions",
-				"Implemented JWT authentication for secure, stateless user sessions",
+				"Built a full-stack web application with a FastAPI REST backend and a React + TypeScript frontend that analyzes legal contracts and returns a plain-English summary, key clauses, and risk flags rated low to critical",
+				"Integrated the Google Gemini API with a prompt tuned for Indian contract law, and validated the JSON output with Pydantic models before storing it",
+				"Implemented PDF and TXT upload (up to 10 MB) with text extraction using pypdf, and stored contracts and analysis history in MongoDB",
+				"Containerized MongoDB with Docker Compose and documented the API with auto-generated Swagger (OpenAPI) docs",
 			],
 			skills: [
+				"Python",
+				"FastAPI",
 				"MongoDB",
-				"Express.js",
 				"React",
+				"Docker",
+				"Gemini API",
+			],
+		},
+		{
+			title: "InterviewAI – AI Mock Interview Platform",
+			description:
+				"A full-stack MERN application that runs AI-driven mock interviews, generating role-specific questions from your resume and scoring each answer.",
+			highlights: [
+				"Built a full-stack MERN application that runs AI-driven mock interviews. It parses an uploaded resume, generates five role-specific Technical or HR questions ordered from easy to hard, and scores each answer",
+				"Integrated the Google Gemini API to extract skills, projects and experience from resume PDFs (pdf.js) and to give per-answer feedback on correctness, communication and confidence, each scored out of 10",
+				"Implemented authentication with Firebase and JWT cookie-based sessions, protected API routes with auth middleware, and added a credit system that checks balance before each interview",
+				"Modeled users and interviews with Mongoose schemas, handled file uploads with Multer, and containerized MongoDB with Docker Compose",
+			],
+			skills: [
+				"React",
+				"Redux",
 				"Node.js",
-				"JWT",
-				"RBAC",
+				"MongoDB",
+				"Firebase",
+				"Docker",
+				"Gemini API",
 			],
 		},
 	];
