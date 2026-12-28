@@ -6,6 +6,7 @@ import OSimage from "../assets/OSimage.png";
 import Firebase from "../assets/Firebase.svg";
 import MLimage from "../assets/machine_learning.png";
 import Kubernetes from "../assets/kubernetes.svg";
+import Redis from "../assets/Redis.svg";
 import {
     SiHtml5,
     SiJavascript,
@@ -23,6 +24,8 @@ import {
     SiPostman,
     SiGithub,
     SiFastapi,
+    SiVercel,
+    SiClaudecode,
 } from "react-icons/si";
 import { FaDocker } from "react-icons/fa";
 import { FaJava } from "react-icons/fa6";
@@ -35,6 +38,7 @@ import {
     Wrench,
     Code2,
     BookOpen,
+    Workflow,
 } from "lucide-react";
 
 const skillCategories = [
@@ -76,7 +80,7 @@ const skillCategories = [
     },
 
     {
-        title: "Backend",
+        title: "Backend & Database",
         icon: <Server className="h-6 w-6 text-green-400" />,
         description: "Developing scalable server-side applications.",
         color: "hover:border-green-400/40 hover:shadow-[0_0_40px_rgba(74,222,128,0.15)]",
@@ -93,15 +97,6 @@ const skillCategories = [
                 name: "FastAPI",
                 icon: <SiFastapi className="text-4xl text-green-500" />,
             },
-        ],
-    },
-
-    {
-        title: "Database",
-        icon: <Database className="h-6 w-6 text-blue-400" />,
-        description: "Working with relational and NoSQL databases.",
-        color: "hover:border-blue-400/40 hover:shadow-[0_0_40px_rgba(59,130,246,0.15)]",
-        skills: [
             {
                 name: "MongoDB",
                 icon: <SiMongodb className="text-4xl text-green-500" />,
@@ -123,6 +118,43 @@ const skillCategories = [
                         className="text-9xl text-blue-500"
                     />
                 ),
+            },
+            {
+                name: "Redis",
+                icon: (
+                    <img
+                        src={Redis}
+                        alt="Redis"
+                        className="h-10 w-10 object-contain"
+                    />
+                ),
+            },
+        ],
+    },
+
+    {
+        title: "Cloud",
+        icon: <Database className="h-6 w-6 text-blue-400" />,
+        description: "Working with relational and NoSQL databases.",
+        color: "hover:border-blue-400/40 hover:shadow-[0_0_40px_rgba(59,130,246,0.15)]",
+        skills: [
+            {
+                name: "Docker",
+                icon: <FaDocker className="text-4xl text-blue-600" />,
+            },
+            {
+                name: "Kubernetes",
+                icon: (
+                    <img
+                        src={Kubernetes}
+                        alt="Kubernetes"
+                        className="text-9xl text-blue-500"
+                    />
+                ),
+            },
+            {
+                name: "Vercel",
+                icon: <SiVercel className="text-4xl text-white" />,
             },
         ],
     },
@@ -146,18 +178,8 @@ const skillCategories = [
                 icon: <SiHoppscotch className="text-4xl text-green-500" />,
             },
             {
-                name: "Docker",
-                icon: <FaDocker className="text-4xl text-blue-600" />,
-            },
-            {
-                name: "Kubernetes",
-                icon: (
-                    <img
-                        src={Kubernetes}
-                        alt="Kubernetes"
-                        className="text-9xl text-blue-500"
-                    />
-                ),
+                name: "Claude Code",
+                icon: <SiClaudecode className="text-4xl text-[#D97757]" />,
             },
         ],
     },
@@ -226,6 +248,10 @@ const skillCategories = [
                 icon: (
                     <img src={MLimage} className="h-10 w-10 object-contain" />
                 ),
+            },
+            {
+                name: "System Design",
+                icon: <Workflow className="text-4xl text-cyan-400" />,
             },
         ],
     },
