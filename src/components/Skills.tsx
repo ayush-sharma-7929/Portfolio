@@ -133,7 +133,7 @@ const skillCategories = [
     },
 
     {
-        title: "Cloud",
+        title: "Cloud & DevOps",
         icon: <Database className="h-6 w-6 text-blue-400" />,
         description: "Working with relational and NoSQL databases.",
         color: "hover:border-blue-400/40 hover:shadow-[0_0_40px_rgba(59,130,246,0.15)]",
@@ -216,7 +216,7 @@ const skillCategories = [
     },
 
     {
-        title: "Coursework",
+        title: "Coursework & Concepts",
         icon: <BookOpen className="h-6 w-6 text-orange-400" />,
         description: "Core Computer Science fundamentals.",
         color: "hover:border-orange-400/40 hover:shadow-[0_0_40px_rgba(251,146,60,0.15)]",
